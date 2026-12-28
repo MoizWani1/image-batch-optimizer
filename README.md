@@ -37,7 +37,7 @@ All processing happens with browser Canvas. No image or image metadata is sent a
 - [web.dev image performance guidance](https://web.dev/learn/performance/image-performance) — why appropriate image sizing and format matter.
 - [MDN canvas toBlob](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) — client-side encoding.
 
-Original dependency-free HTML/CSS/JS implementation, MIT licensed.
+Original dependency-free HTML/CSS/JS application, MIT licensed. The Uiverse UI element is credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Live application
 
